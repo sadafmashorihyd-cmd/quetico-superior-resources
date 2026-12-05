@@ -242,94 +242,9 @@ export default function AboutPage() {
                 </p>
               </div>
             </div>
-
-            <div className="mt-4 border border-white/5 bg-ink p-6 md:p-7">
-              <div className="h-12 w-12 rounded-full border border-gold-dim/50" />
-
-              <p className="mt-4 font-display text-lg text-paper">
-                Robin Webster
-              </p>
-
-              <p className="mt-1 text-[13px] text-gold-light">
-                Independent Consultant
-              </p>
-
-              <div className="mt-4 space-y-3 text-[14px] leading-[1.6] text-slate-light">
-                <p>
-                  Robin Webster is President of RKB Wolf LLC which helps
-                  companies in the business of discovery.
-                </p>
-
-                <p>
-                  Robin has worked with junior explorers in Northern Ontario
-                  for 20 years and is highly experienced in project management
-                  and operations. Robin&rsquo;s experience also includes
-                  permitting and community engagement work through which he
-                  developed strong relationships at multiple levels of
-                  government and First Nations communities.
-                </p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
     </>
   );
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
